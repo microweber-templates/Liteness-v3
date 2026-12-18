@@ -289,6 +289,9 @@
         background: #41414e;
         color: #fff;
     }
+    .lite-page .lite-read a.lite-btn {
+        text-transform: none;
+    }
     .lite-post img {
         width: 100%;
         height: 180px;
@@ -333,11 +336,42 @@
     }
     @media (max-width: 800px) {
         .lite-grid,
-        .lite-footer-row,
-        .lite-navrow,
-        .lite-brandbar {
+        .lite-footer-row {
             display: grid;
             grid-template-columns: 1fr;
+        }
+        .lite-brandbar {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .lite-navrow {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+            gap: 8px;
+        }
+        .lite-nav {
+            flex: 1 1 auto;
+            flex-wrap: nowrap;
+            gap: 0 3px;
+            min-width: 0;
+            padding: 8px 0;
+        }
+        .lite-nav a {
+            font-size: 8px;
+            letter-spacing: 0;
+            white-space: nowrap;
+        }
+        .lite-page a.lite-current {
+            padding: 3px 4px;
+        }
+        .lite-search {
+            width: 64px;
+            flex: 0 0 64px;
+            max-width: 64px;
         }
         .lite-powered,
         .lite-footer nav {
