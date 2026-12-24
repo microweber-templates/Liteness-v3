@@ -387,6 +387,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="lite-page">
     <header class="lite-header">
         <div class="lite-wrap lite-brandbar">
@@ -529,5 +530,6 @@
             <p class="lite-powered">Website Builder by Microweber</p>
         </div>
     </footer>
+</div>
 </div>
 @endsection

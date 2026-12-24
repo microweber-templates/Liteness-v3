@@ -409,6 +409,7 @@ description: Visit, write, or reserve a Liteness piece.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="lite-page">
     <header class="lite-header">
@@ -490,5 +491,6 @@ description: Visit, write, or reserve a Liteness piece.
             <p class="lite-powered">Website Builder by Microweber</p>
         </div>
     </footer>
+</div>
 </div>
 @endsection

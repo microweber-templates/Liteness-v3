@@ -401,6 +401,7 @@ description: Liteness rooms and objects.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="lite-page">
     <header class="lite-header">
@@ -494,5 +495,6 @@ description: Liteness rooms and objects.
             <p class="lite-powered">Website Builder by Microweber</p>
         </div>
     </footer>
+</div>
 </div>
 @endsection
